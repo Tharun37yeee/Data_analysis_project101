@@ -21,3 +21,11 @@ Python
 -> Python contains some important libraries like numpy, pandas, matplotlib, seaborn for analysis of data.
 -> Here, python is primarily used for data cleaning and feature extraction. This cleaned data is used for furthur analysis of data using other tools.
 -> Then, visualized the trends of sales which helped in finding some very useful insights.
+
+----------------------------------------------------------------------------------------------------------
+PowerBI and Tableau
+
+-> PowerBI and Tableau are two different data visualization tools which are excellent on their own ways.
+-> The Tableau dashboard provides a comprehensive, single-page view of the restaurant's sales performance. It features custom color palettes and interactive filtering to allow for deep-dives into the data.
+-> The Power BI file provides an alternative, interactive reporting suite. It mirrors the core insights discovered during the SQL and Python phases while offering Power BI's native cross-filtering and drill-down capabilities.
+-> Here, we plotted on some graphs like a bar graph which ranks the total number of pizzas sold by specific pizza name, highlighting best-sellers and underperformers, square heatmap which analyzes peak rush hours by plotting order times against order dates, crucial for staff scheduling.
